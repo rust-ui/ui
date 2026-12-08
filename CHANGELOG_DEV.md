@@ -28,7 +28,7 @@ Internal changelog for the dioxus-ui site (not user-facing).
   required evidence, reproduction details, system info, research checklists,
   direct Discussions routing, a component-request discussion template,
   a pull-request template, root contribution guidelines, a stale issue/PR
-  workflow, Dependabot updates, private vulnerability reporting, and PR code
+  workflow, private vulnerability reporting, and PR code
   checks for typos, formatting, and Clippy.
 
 - **Article SEO and quality system**: added `rust_ui_internals/SOP_WRITE_ARTICLE.md` and `scripts/lint_articles.py` (scores each article out of 10, blocks on dashes, dead internal links, FAQ count, word count). Rewrote and expanded all articles to 2200+ words with TL;DR, tables, FAQ, sources, and original SVG diagrams, and added a dark mode and Tailwind theming guide. Added `FAQPage` JSON-LD, `Person` author and image in article JSON-LD, a "Keep reading" block, an internal Articles nav link, a footer link, and a latest articles section on the home page to fix crawl paths.
