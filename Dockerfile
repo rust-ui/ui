@@ -1,10 +1,11 @@
 # ------- 1. CHEF STAGE ------- #
 FROM messense/rust-musl-cross:x86_64-musl AS chef
 
-RUN cargo install cargo-binstall --locked
+# Pinned: newer releases need a more recent rustc than the one in the base image.
+RUN cargo install cargo-binstall --version 1.27.0 --locked
 RUN cargo binstall cargo-chef --no-confirm
 RUN apt-get update && apt-get install -y libssl-dev pkg-config
-RUN cargo install dioxus-cli --locked --target x86_64-unknown-linux-gnu
+RUN cargo install dioxus-cli --version 0.7.10 --locked --target x86_64-unknown-linux-gnu
 RUN rustup target add wasm32-unknown-unknown
 ENV RUSTUP_TOOLCHAIN=stable
 

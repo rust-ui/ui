@@ -16,6 +16,8 @@ Internal changelog for the dioxus-ui site (not user-facing).
   panicked in the browser, which froze client-side navigation (#92).
 - **SQLite vulnerability**: update `rusqlite` to 0.41 (`libsqlite3-sys` 0.39),
   which fixes RUSTSEC-2026-0459, and replace the yanked `serde` 1.0.229.
+- **Docker build**: pin `cargo-binstall` to 1.27.0 and `dioxus-cli` to 0.7.10.
+  The latest `cargo-binstall` needs a newer rustc than the base image provides.
 - **Leptos CLI registry**: point `ui-cli` to `leptos.rust-ui.com` so it lists the current Leptos registry instead of stale root-domain hooks.
 - **Markdown parser vulnerability**: update `pulldown-cmark` to 0.13.5, which
   fixes exponential event growth when wikilinks are enabled.
