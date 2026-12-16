@@ -22,7 +22,8 @@ serde_json.workspace = true
 strum.workspace = true
 js-sys.workspace = true
 wasm-bindgen.workspace = true
-time = { version = "0.3", features = ["formatting", "macros"] }
+# The workspace entry enables `wasm-bindgen`: without it `now_utc()` panics in the browser.
+time = { workspace = true, features = ["formatting", "macros"] }
 gloo-timers = { version = "0.3", features = ["futures"] }
 web-sys.workspace = true
 

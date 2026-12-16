@@ -11,6 +11,9 @@ Internal changelog for the dioxus-ui site (not user-facing).
 
 ### Fixed
 
+- **Date Picker navigation crash**: make `registry` inherit the workspace `time`
+  dependency so its `wasm-bindgen` feature is enabled. `OffsetDateTime::now_utc()`
+  panicked in the browser, which froze client-side navigation (#92).
 - **Leptos CLI registry**: point `ui-cli` to `leptos.rust-ui.com` so it lists the current Leptos registry instead of stale root-domain hooks.
 - **Markdown parser vulnerability**: update `pulldown-cmark` to 0.13.5, which
   fixes exponential event growth when wikilinks are enabled.
