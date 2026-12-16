@@ -12,6 +12,7 @@ ignore = [
     "RUSTSEC-2025-0057", # fxhash, pulled by wry/dioxus-desktop, no safe upgrade
     "RUSTSEC-2024-0436", # paste, pulled by dioxus-desktop (image/rav1e), no safe upgrade
     "RUSTSEC-2024-0370", # proc-macro-error, pulled by dioxus-desktop, no safe upgrade
+    "RUSTSEC-2026-0543", # chrono (unmaintained), required by dioxus-server, no safe upgrade
 ]
 
 [licenses]
